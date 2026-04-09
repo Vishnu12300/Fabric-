@@ -1,0 +1,7 @@
+{
+  "name": "FABRIC GUARD AI",
+  "description": "AI-powered fabric defect detection system featuring live camera analysis and image upload capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
